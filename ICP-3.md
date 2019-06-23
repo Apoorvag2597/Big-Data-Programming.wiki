@@ -12,8 +12,13 @@ In this task, we have three functions mainly, MatrixMap, MatrixReduce and Matrix
 
 
 ## Inputs -
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-1/ICP3/Documentation/attachments/input_m.JPG)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-1/ICP3/Documentation/attachments/input_n.JPG)
 
 ## Output-
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-1/ICP3/Documentation/attachments/output.JPG)
 
 ## Configurations-
 
