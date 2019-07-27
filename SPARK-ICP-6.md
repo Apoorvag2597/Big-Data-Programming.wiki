@@ -73,5 +73,12 @@ To apply BFS algorithm on the graph. It is for searching mechanism between all t
 ![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/ICP6/Documentation/Module%202-ICP6/Bonus_BFS_Code.png)
 
 Output-
-![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/ICP6/Documentation/Module%202-ICP6/13.PNG) 
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/ICP6/Documentation/Module%202-ICP6/14.PNG) 
 
+2.Label Propagation Algorithm
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/ICP6/Documentation/Module%202-
+ICP6/Bonus_LPA_Code.png)
+
+Output-
+![](![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/ICP6/Documentation/Module%202-ICP6/13.PNG))
