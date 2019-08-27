@@ -1,8 +1,10 @@
-Name - Apoorva Geetanjali Avadhanula
+## Name - Apoorva Geetanjali Avadhanula
 
-Class ID - 34
+## Class ID - 34
 
-Part 1
+
+### Part 1
+
 
 To implement Facebook common friends using MapReduce Algorithm
 
@@ -15,7 +17,9 @@ Input
 Output -
 ![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Lab%201/output.png)
 
-Part 2
+
+### Part 2
+
 
 Counting and Summing using MapReduce
 
@@ -30,7 +34,9 @@ Input
 Output
 ![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Lab%201/output%20(1).png)
 
-Part 3
+
+### Part 3
+
 
 Consider a dataset and perform 10 Queries
 
@@ -41,7 +47,7 @@ Describing the dataset
 ![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Lab%201/describe.png)
 
 
-Queries
+### Queries
 
 Query 1
 ![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Lab%201/q1.png)
@@ -73,7 +79,9 @@ Query 9
 Query 10
 ![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Lab%201/q10.png)
 
-Part 4
+
+### Part 4
+
 
 Consider a dataset and perform 10 Solr queries.
 
@@ -85,7 +93,7 @@ Dataset Configuration
 Dataset
 ![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Lab%201/fulldata.png)
 
-Queries
+### Queries
 
 Query 1
 ![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Lab%201/solrq1.png)
