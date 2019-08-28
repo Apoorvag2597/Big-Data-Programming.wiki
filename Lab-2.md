@@ -44,6 +44,40 @@ Output
 
 ![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/2-output3.png)
 
-![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/2-output3.png)
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/2-output4.png)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/2-output5.png)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/2-output6.png)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/2-output7.png)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/2-output8.png)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/2-output9.png)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/2-output10.png)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/2-output11.png)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/2-output12.png)
+
+
+### Part 3
+
+Spark Streaming - Perform Word-Count on Twitter Streaming Data using Spark
+
+Input
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/3-code1.png)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/3-code2.png)
+
+Output
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/3-output1.png)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/3-output2.png)
+
+![](https://github.com/Apoorvag2597/Big-Data-Programming/blob/master/Phase-2/Lab%202/3-output3.png)
 
 
